@@ -1,0 +1,569 @@
+{
+  "sourceJql": "project = PB AND issuetype in (Story, Tech) AND status = Closed AND resolutiondate >= \"2026-01-01\" ORDER BY resolutiondate ASC",
+  "generatedAt": "2026-06-05T12:46:17.224233+00:00",
+  "total": 1732,
+  "stats": {
+    "mean": 109.85,
+    "median": 38.11,
+    "p75": 133.96,
+    "p85": 196.44,
+    "p95": 519.2,
+    "min": 0.0,
+    "max": 1471.07
+  },
+  "distribution": [
+    {
+      "bucket": "0-1d",
+      "count": 157,
+      "pct": 9.1
+    },
+    {
+      "bucket": "1-3d",
+      "count": 78,
+      "pct": 4.5
+    },
+    {
+      "bucket": "3-7d",
+      "count": 120,
+      "pct": 6.9
+    },
+    {
+      "bucket": "7-14d",
+      "count": 133,
+      "pct": 7.7
+    },
+    {
+      "bucket": "14-30d",
+      "count": 271,
+      "pct": 15.6
+    },
+    {
+      "bucket": "30-60d",
+      "count": 296,
+      "pct": 17.1
+    },
+    {
+      "bucket": "60-90d",
+      "count": 136,
+      "pct": 7.9
+    },
+    {
+      "bucket": "90d+",
+      "count": 541,
+      "pct": 31.2
+    }
+  ],
+  "byType": {
+    "Story": {
+      "count": 822,
+      "median": 33.83,
+      "p85": 168.1,
+      "p95": 266.11
+    },
+    "Tech": {
+      "count": 910,
+      "median": 45.5,
+      "p85": 295.99,
+      "p95": 647.69
+    }
+  },
+  "byMonth": [
+    {
+      "month": "2026-01",
+      "count": 189,
+      "median": 69.13,
+      "p85": 314.21,
+      "p95": 500.41
+    },
+    {
+      "month": "2026-02",
+      "count": 353,
+      "median": 28.05,
+      "p85": 334.52,
+      "p95": 661.21
+    },
+    {
+      "month": "2026-03",
+      "count": 436,
+      "median": 54.06,
+      "p85": 172.09,
+      "p95": 249.27
+    },
+    {
+      "month": "2026-04",
+      "count": 425,
+      "median": 31.13,
+      "p85": 155.48,
+      "p95": 339.92
+    },
+    {
+      "month": "2026-05",
+      "count": 250,
+      "median": 33.38,
+      "p85": 160.73,
+      "p95": 488.9
+    },
+    {
+      "month": "2026-06",
+      "count": 79,
+      "median": 35.2,
+      "p85": 70.92,
+      "p95": 258.67
+    }
+  ],
+  "topSlow": [
+    {
+      "key": "PB-1898",
+      "summary": "Обновить / привести в порядок README.md",
+      "issueType": "Tech",
+      "status": "Closed",
+      "created": "2022-01-25T10:38:10.000+0000",
+      "resolved": "2026-02-04T12:20:14.000+0000",
+      "createdDate": "2022-01-25",
+      "resolvedDate": "2026-02-04",
+      "leadHours": 35305.7,
+      "leadDays": 1471.07,
+      "assignee": "Плотников Алексей Евгеньевич",
+      "priority": "Major",
+      "labels": [
+        "FrontendBacklog"
+      ],
+      "components": [
+        "Desktop Site",
+        "Mobile Site"
+      ],
+      "sprints": []
+    },
+    {
+      "key": "PB-2482",
+      "summary": "Немного доработать релизного бота",
+      "issueType": "Tech",
+      "status": "Closed",
+      "created": "2022-02-17T18:31:03.000+0000",
+      "resolved": "2026-02-04T13:44:17.000+0000",
+      "createdDate": "2022-02-17",
+      "resolvedDate": "2026-02-04",
+      "leadHours": 34747.22,
+      "leadDays": 1447.8,
+      "assignee": "Кузнецов Егор Константинович [X]",
+      "priority": "Major",
+      "labels": [
+        "FrontendBacklog",
+        "qa_improvements",
+        "rca",
+        "ЧМ-2022"
+      ],
+      "components": [
+        "Unknown"
+      ],
+      "sprints": []
+    },
+    {
+      "key": "PB-6478",
+      "summary": "Реализовать инпут select",
+      "issueType": "Tech",
+      "status": "Closed",
+      "created": "2022-08-08T15:25:27.000+0000",
+      "resolved": "2026-02-04T12:33:27.000+0000",
+      "createdDate": "2022-08-08",
+      "resolvedDate": "2026-02-04",
+      "leadHours": 30621.13,
+      "leadDays": 1275.88,
+      "assignee": "Секачев Виталий Константинович",
+      "priority": "Major",
+      "labels": [
+        "FrontendBacklog"
+      ],
+      "components": [
+        "Desktop Site",
+        "Mobile Site"
+      ],
+      "sprints": []
+    },
+    {
+      "key": "PB-9881",
+      "summary": "[МП] Запретить пропуск Force Update через выключение интернета",
+      "issueType": "Tech",
+      "status": "Closed",
+      "created": "2022-11-29T10:05:31.000+0000",
+      "resolved": "2026-04-30T10:57:56.000+0000",
+      "createdDate": "2022-11-29",
+      "resolvedDate": "2026-04-30",
+      "leadHours": 29952.87,
+      "leadDays": 1248.04,
+      "assignee": "Зуев Алексей Андреевич",
+      "priority": "Major",
+      "labels": [
+        "unfinished",
+        "Аналитика_Events"
+      ],
+      "components": [
+        "Mobile 2.0"
+      ],
+      "sprints": [
+        "VIP/Comms 68",
+        "VIP/Comms 69"
+      ]
+    },
+    {
+      "key": "PB-11952",
+      "summary": "Высокая стоимость апдейта старых DataPoints при добавлении новых",
+      "issueType": "Tech",
+      "status": "Closed",
+      "created": "2023-02-07T13:36:01.000+0000",
+      "resolved": "2026-04-17T12:17:27.000+0000",
+      "createdDate": "2023-02-07",
+      "resolvedDate": "2026-04-17",
+      "leadHours": 27958.69,
+      "leadDays": 1164.95,
+      "assignee": "Unassigned",
+      "priority": "Minor",
+      "labels": [
+        "OnbTech",
+        "Onboarding"
+      ],
+      "components": [
+        "LSNext KYC"
+      ],
+      "sprints": []
+    },
+    {
+      "key": "PB-13433",
+      "summary": "[Template][ELK] How to request for a change from [SOME_LEVEL] logging level to [ANOTHER_LEVEL]",
+      "issueType": "Tech",
+      "status": "Closed",
+      "created": "2023-03-16T16:34:06.000+0000",
+      "resolved": "2026-05-06T11:17:04.000+0000",
+      "createdDate": "2023-03-16",
+      "resolvedDate": "2026-05-06",
+      "leadHours": 27522.72,
+      "leadDays": 1146.78,
+      "assignee": "Unassigned",
+      "priority": "Minor",
+      "labels": [
+        "Maintenance",
+        "Payments",
+        "QA_payments",
+        "tech_payments",
+        "template_payments"
+      ],
+      "components": [
+        "Payments Adapter"
+      ],
+      "sprints": []
+    },
+    {
+      "key": "PB-14173",
+      "summary": "[Template][ELK] Errors handling using DLQ implemented for payments-handled-transaction topic",
+      "issueType": "Tech",
+      "status": "Closed",
+      "created": "2023-03-31T18:14:23.000+0000",
+      "resolved": "2026-05-06T11:17:22.000+0000",
+      "createdDate": "2023-03-31",
+      "resolvedDate": "2026-05-06",
+      "leadHours": 27161.05,
+      "leadDays": 1131.71,
+      "assignee": "Костенок Екатерина Павловна",
+      "priority": "Minor",
+      "labels": [
+        "Maintenance",
+        "Payments",
+        "QA_payments",
+        "tech_payments",
+        "template_payments"
+      ],
+      "components": [
+        "Payments Adapter"
+      ],
+      "sprints": []
+    },
+    {
+      "key": "PB-11870",
+      "summary": "Настроить Playwright",
+      "issueType": "Tech",
+      "status": "Closed",
+      "created": "2023-02-02T19:56:18.000+0000",
+      "resolved": "2026-02-04T13:41:30.000+0000",
+      "createdDate": "2023-02-02",
+      "resolvedDate": "2026-02-04",
+      "leadHours": 26345.75,
+      "leadDays": 1097.74,
+      "assignee": "Чиликов Вадим Андреевич",
+      "priority": "Minor",
+      "labels": [
+        "FrontendBacklog",
+        "feature_taem_payments",
+        "frontend"
+      ],
+      "components": [
+        "Mobile Site"
+      ],
+      "sprints": []
+    },
+    {
+      "key": "PB-16047",
+      "summary": "Создавать MR из desktop в terminal",
+      "issueType": "Tech",
+      "status": "Closed",
+      "created": "2023-05-23T12:16:12.000+0000",
+      "resolved": "2026-05-04T16:55:13.000+0000",
+      "createdDate": "2023-05-23",
+      "resolvedDate": "2026-05-04",
+      "leadHours": 25852.65,
+      "leadDays": 1077.19,
+      "assignee": "Unassigned",
+      "priority": "Major",
+      "labels": [
+        "FrontendBacklog"
+      ],
+      "components": [
+        "Unknown"
+      ],
+      "sprints": []
+    },
+    {
+      "key": "PB-12909",
+      "summary": "[МП] Разнести тексты для обновления в экранах softUpdate на разные сторы",
+      "issueType": "Tech",
+      "status": "Closed",
+      "created": "2023-03-03T15:00:46.000+0000",
+      "resolved": "2026-01-31T14:46:14.000+0000",
+      "createdDate": "2023-03-03",
+      "resolvedDate": "2026-01-31",
+      "leadHours": 25559.76,
+      "leadDays": 1064.99,
+      "assignee": "Unassigned",
+      "priority": "Minor",
+      "labels": [],
+      "components": [
+        "Mobile 2.0"
+      ],
+      "sprints": []
+    },
+    {
+      "key": "PB-13200",
+      "summary": "Отказаться от Yarn Classic",
+      "issueType": "Tech",
+      "status": "Closed",
+      "created": "2023-03-10T13:10:51.000+0000",
+      "resolved": "2026-02-04T12:59:53.000+0000",
+      "createdDate": "2023-03-10",
+      "resolvedDate": "2026-02-04",
+      "leadHours": 25487.82,
+      "leadDays": 1061.99,
+      "assignee": "Чиликов Вадим Андреевич",
+      "priority": "Major",
+      "labels": [
+        "FrontendBacklog"
+      ],
+      "components": [
+        "Desktop Site",
+        "Mobile Site"
+      ],
+      "sprints": []
+    },
+    {
+      "key": "PB-16933",
+      "summary": "Rename VerificationProviderType Enum",
+      "issueType": "Tech",
+      "status": "Closed",
+      "created": "2023-06-13T10:38:51.000+0000",
+      "resolved": "2026-04-17T12:16:08.000+0000",
+      "createdDate": "2023-06-13",
+      "resolvedDate": "2026-04-17",
+      "leadHours": 24937.62,
+      "leadDays": 1039.07,
+      "assignee": "Юрин Александр Алексеевич [X]",
+      "priority": "Trivial",
+      "labels": [
+        "IAPI_2.0",
+        "OnbTech",
+        "Onboarding",
+        "unfinished_ok"
+      ],
+      "components": [
+        "LSNext KYC"
+      ],
+      "sprints": []
+    },
+    {
+      "key": "PB-17031",
+      "summary": "LS Next Kyc: Rename some columns in UserIdentifier table",
+      "issueType": "Tech",
+      "status": "Closed",
+      "created": "2023-06-14T17:23:52.000+0000",
+      "resolved": "2026-04-17T12:16:48.000+0000",
+      "createdDate": "2023-06-14",
+      "resolvedDate": "2026-04-17",
+      "leadHours": 24906.88,
+      "leadDays": 1037.79,
+      "assignee": "Unassigned",
+      "priority": "Trivial",
+      "labels": [
+        "IAPI_2.0",
+        "OnbTech",
+        "Onboarding"
+      ],
+      "components": [
+        "LSNext KYC"
+      ],
+      "sprints": []
+    },
+    {
+      "key": "PB-15841",
+      "summary": "Использовать функциональные компоненты и типизацию для bui-outcome",
+      "issueType": "Tech",
+      "status": "Closed",
+      "created": "2023-05-18T11:48:45.000+0000",
+      "resolved": "2026-03-10T06:45:41.000+0000",
+      "createdDate": "2023-05-18",
+      "resolvedDate": "2026-03-10",
+      "leadHours": 24642.95,
+      "leadDays": 1026.79,
+      "assignee": "Троицкая Екатерина Александровна",
+      "priority": "Minor",
+      "labels": [],
+      "components": [
+        "Mobile 2.0"
+      ],
+      "sprints": [
+        "Events WEB 31"
+      ]
+    },
+    {
+      "key": "PB-14968",
+      "summary": "Перенести документацию в ligastavok/frontend/docs",
+      "issueType": "Tech",
+      "status": "Closed",
+      "created": "2023-04-21T12:45:55.000+0000",
+      "resolved": "2026-02-04T13:42:42.000+0000",
+      "createdDate": "2023-04-21",
+      "resolvedDate": "2026-02-04",
+      "leadHours": 24480.95,
+      "leadDays": 1020.04,
+      "assignee": "Плотников Алексей Евгеньевич",
+      "priority": "Minor",
+      "labels": [
+        "FrontendBacklog"
+      ],
+      "components": [
+        "Desktop Site"
+      ],
+      "sprints": []
+    },
+    {
+      "key": "PB-18600",
+      "summary": "Фильтрация платежных каналов по лимитам",
+      "issueType": "Tech",
+      "status": "Closed",
+      "created": "2023-08-02T13:28:27.000+0000",
+      "resolved": "2026-03-23T08:16:37.000+0000",
+      "createdDate": "2023-08-02",
+      "resolvedDate": "2026-03-23",
+      "leadHours": 23130.8,
+      "leadDays": 963.78,
+      "assignee": "Алексеенко Максим Владимирович",
+      "priority": "Major",
+      "labels": [
+        "Payments",
+        "app_payments",
+        "feature_taem_payments",
+        "редизайн_payments_app"
+      ],
+      "components": [
+        "Mobile 2.0"
+      ],
+      "sprints": [
+        "On&Pay feature 79",
+        "Onb & Pay feature 78",
+        "Payments feature 73",
+        "Payments feature 74",
+        "Payments feature 75",
+        "Payments feature 76",
+        "Payments feature 77"
+      ]
+    },
+    {
+      "key": "PB-20984",
+      "summary": "Создать MVP админки для better-gitlab-bot",
+      "issueType": "Tech",
+      "status": "Closed",
+      "created": "2023-10-04T18:32:32.000+0000",
+      "resolved": "2026-05-04T16:53:34.000+0000",
+      "createdDate": "2023-10-04",
+      "resolvedDate": "2026-05-04",
+      "leadHours": 22630.35,
+      "leadDays": 942.93,
+      "assignee": "Unassigned",
+      "priority": "Major",
+      "labels": [
+        "FrontendBacklog"
+      ],
+      "components": [],
+      "sprints": []
+    },
+    {
+      "key": "PB-20988",
+      "summary": "Формировать отчет по Frontend Points",
+      "issueType": "Tech",
+      "status": "Closed",
+      "created": "2023-10-04T19:12:41.000+0000",
+      "resolved": "2026-05-04T16:54:43.000+0000",
+      "createdDate": "2023-10-04",
+      "resolvedDate": "2026-05-04",
+      "leadHours": 22629.7,
+      "leadDays": 942.9,
+      "assignee": "Кузнецов Егор Константинович [X]",
+      "priority": "Major",
+      "labels": [
+        "FrontendBacklog"
+      ],
+      "components": [],
+      "sprints": []
+    },
+    {
+      "key": "PB-21585",
+      "summary": "Рефакторинг ReleasesController",
+      "issueType": "Tech",
+      "status": "Closed",
+      "created": "2023-10-20T08:46:35.000+0000",
+      "resolved": "2026-05-04T16:46:29.000+0000",
+      "createdDate": "2023-10-20",
+      "resolvedDate": "2026-05-04",
+      "leadHours": 22256.0,
+      "leadDays": 927.33,
+      "assignee": "Кузнецов Егор Константинович [X]",
+      "priority": "Major",
+      "labels": [
+        "FrontendBacklog"
+      ],
+      "components": [
+        "Unknown"
+      ],
+      "sprints": [
+        "WEB LINE"
+      ]
+    },
+    {
+      "key": "PB-21213",
+      "summary": "Возвращать в корзину или одинар после пополнения",
+      "issueType": "Story",
+      "status": "Closed",
+      "created": "2023-10-10T11:52:46.000+0000",
+      "resolved": "2026-04-17T12:23:31.000+0000",
+      "createdDate": "2023-10-10",
+      "resolvedDate": "2026-04-17",
+      "leadHours": 22080.51,
+      "leadDays": 920.02,
+      "assignee": "Омарков Виктор Александрович",
+      "priority": "Major",
+      "labels": [
+        "Improve",
+        "Payments",
+        "frontend"
+      ],
+      "components": [],
+      "sprints": []
+    }
+  ]
+}
